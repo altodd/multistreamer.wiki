@@ -328,3 +328,4 @@ function module.publish_stop(account,stream)
 end
 ```
 
+## `err = module.

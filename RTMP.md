@@ -3,7 +3,7 @@
 ## Features
 
 | Video Streaming | Metadata Update |
--------------------------------------
+|-----------------|-----------------|
 | **Yes**         | No              |
 
 ## Details
