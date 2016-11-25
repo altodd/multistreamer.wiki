@@ -12,6 +12,9 @@ A non-OAuth module exposes a method to create a simple registration
 form, the module can request and save any pieces of data it needs. The
 main app will handle saving all the pieces of data.
 
+There's two skeleton network modules to serve as a starting point,
+`networks/skeleton.oauth.lua` and `networks/skeleton.plain.lua`
+
 
 All modules expose methods for:
 
@@ -328,4 +331,11 @@ function module.publish_stop(account,stream)
 end
 ```
 
-## `err = module.
+## `err = module.check_errors(account)` (all network modules)
+
+This function is called everytime the user pulls up the main index page.
+It provides an opportunity to check if any keys are out-of-date, refresh
+metadata, etc.
+
+It should either return some error text to display next to the account,
+or something false-y/nil if there's nothing to display.
