@@ -314,6 +314,27 @@ function module.publish_start(account,stream)
 end
 ```
 
+## `ok, err = module.notify_update(account, stream)` (all network modules)
+
+This function is called every 30 seconds while a stream is active.
+
+If you need to make some type of request *after* streaming has started,
+this is where you'd do it. For example, the YouTube module has to
+'transition' a live broadcast to 'live' after video has started, so it's
+done within this module.
+
+If streaming needs to be stopped for some reason, returning something
+false-y will stop all streaming.
+
+```lua
+function module.notify_update(account, stream)
+  local stream_id = stream:get('stream_id')
+
+  -- do some things
+  return true, nil
+end
+```
+
 ## `nil = module.publish_stop(account, stream)` (all network modules)
 
 This function is called when the user stops streaming data. `account`
