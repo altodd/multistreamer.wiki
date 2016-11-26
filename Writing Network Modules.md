@@ -291,24 +291,49 @@ end
 ```
 
 
-## `rtmp_url, err = module.publish_start(account, stream)` (all network modules)
+## `function = module.publish_start(account, stream)` (all network modules)
 
 This function is called when the user starts streaming data. `account`
 and `stream` are keystores to account-wide settings and per-stream 
 settings.
 
-The network module should take whatever actions it needs to create a
-video, update channel metadata, etc, and return a URL to push data
-to via rtmp.
+The module should return a function with the following signature:
+
+`function(dict_prefix,err_key)`
+
+The module should pull in any needed keys from the keystores *before*
+returning the function. I seemed to have problems with using
+keystores inside the returned function.
+
+The returned function should take whatever actions it needs to create a
+video, update channel metadata, and get or generate an RTMP URL.
+
+Any needed data (video ID) can be saved into shared memory.
+
+It should then save the RTMP URL to the `stream_storage` shared dictionary.
+Example:
+
+```lua
+ngx.shared.stream_storage:set(dict_prefix .. 'rtmp_url', (rtmp url))`
+```
+
+In the case of an error, call `rpush` or `lpush` on `err_key`, ie:
+
+```lua
+ngx.shared.stream_storage:rpush(err_key,'Failed to get RTMP URL')
+```
+
+Some example code
 
 ```lua
 function module.publish_start(account,stream)
   local title = stream:get('title')
 
-  -- do something with title, like make an http request to the service
-
-  local rtmp_url = make_rtmp_url_somehow()
-  return rtmp_url, nil
+  return function(dict_prefix, err_key)
+    -- do something with title, like make an http request to the service
+    local rtmp_url = make_rtmp_url_somehow()
+    ngx.shared.stream_storage:set(dict_prefix .. 'rtmp_url', rtmp_url)
+  end
 end
 ```
 
@@ -321,15 +346,25 @@ this is where you'd do it. For example, the YouTube module has to
 'transition' a live broadcast to 'live' after video has started, so it's
 done within this module.
 
-If streaming needs to be stopped for some reason, returning something
-false-y will stop all streaming.
+The module should return a function with the following signature:
+
+`function(dict_prefix,err_key)`
+
+The module should pull in any needed keys from the keystores *before*
+returning the function. I seemed to have problems with using
+keystores inside the returned function.
+
+If streaming needs to be stopped for some reason, push a value onto
+`err_key`.
 
 ```lua
 function module.notify_update(account, stream)
   local stream_id = stream:get('stream_id')
 
-  -- do some things
-  return true, nil
+  return function(dict_prefix, err_key)
+    -- do some things
+    return true, nil
+  end
 end
 ```
 
@@ -339,14 +374,20 @@ This function is called when the user stops streaming data. `account`
 and `stream` are keystores to account-wide settings and per-stream 
 settings.
 
-The network module should take whatever actions it needs to end
-the video, if any. The return value of this is not checked.
+The module should return a function with the following signature:
 
+`function(dict_prefix)`
+
+The module should pull in any needed keys from the keystores *before*
+returning the function. I seemed to have problems with using
+keystores inside the returned function.
 
 ```lua
 function module.publish_stop(account,stream)
-  -- do whatever you need to do
-  return
+  return function(dict_prefix)
+    -- do whatever you need to do
+    return
+  end
 end
 ```
 
