@@ -311,10 +311,15 @@ video, update channel metadata, and get or generate an RTMP URL.
 Any needed data (video ID) can be saved into shared memory.
 
 It should then save the RTMP URL to the `stream_storage` shared dictionary.
+
+If available, it should also save a shareable HTTP URL to `http_url` - this
+URL is used for sending out notifications/tweets/etc.
+
 Example:
 
 ```lua
-ngx.shared.stream_storage:set(dict_prefix .. 'rtmp_url', (rtmp url))`
+ngx.shared.stream_storage:set(dict_prefix .. 'http_url', (http_url))
+ngx.shared.stream_storage:set(dict_prefix .. 'rtmp_url', (rtmp url))
 ```
 
 In the case of an error, call `rpush` or `lpush` on `err_key`, ie:
@@ -336,6 +341,13 @@ function module.publish_start(account,stream)
   end
 end
 ```
+
+## `ok, err = module.publish_started(account, stream, dict_prefix)` (all network modules)
+
+This is run after the function from `publish_start` has finished. If a module
+has some actions it needs to take that can't be done inside the nginx thread,
+this is the time to do it - like copying data from shared memory to the
+keystore.
 
 ## `ok, err = module.notify_update(account, stream)` (all network modules)
 
