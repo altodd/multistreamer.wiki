@@ -1,5 +1,3 @@
-# Facebook
-
 ## Features
 
 | Video Streaming | Metadata Update |

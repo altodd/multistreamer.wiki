@@ -1,5 +1,3 @@
-# Writing New Network Modules
-
 Network modules are just Lua tables with some predefined methods.
 
 There's two kinds of modules - oauth, and non-oauth.

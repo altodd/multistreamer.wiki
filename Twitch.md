@@ -1,5 +1,3 @@
-# Twitch
-
 ## Features
 
 | Video Streaming | Metadata Update |
