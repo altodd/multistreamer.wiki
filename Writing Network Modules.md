@@ -291,42 +291,22 @@ end
 ```
 
 
-## `function = module.publish_start(account, stream)` (all network modules)
+## `rtmp_url, err = module.publish_start(account, stream, dict_prefix)` (all network modules)
 
 This function is called when the user starts streaming data. `account`
 and `stream` are keystores to account-wide settings and per-stream 
-settings.
-
-The module should return a function with the following signature:
-
-`function(dict_prefix,err_key)`
-
-The module should pull in any needed keys from the keystores *before*
-returning the function. I seemed to have problems with using
-keystores inside the returned function.
+settings, and `dict_prefix` is a prefix to use if saving items to
+the in-memory dictionary.
 
 The returned function should take whatever actions it needs to create a
 video, update channel metadata, and get or generate an RTMP URL.
 
-Any needed data (video ID) can be saved into shared memory.
+Any ephemeral needed data (video ID) can be saved into shared memory. If
+data needs to be accessed by some code outside of multistreamer, it should
+be saved to the stream keystore.
 
-It should then save the RTMP URL to the `stream_storage` shared dictionary.
-
-If available, it should also save a shareable HTTP URL to `http_url` - this
-URL is used for sending out notifications/tweets/etc.
-
-Example:
-
-```lua
-ngx.shared.stream_storage:set(dict_prefix .. 'http_url', (http_url))
-ngx.shared.stream_storage:set(dict_prefix .. 'rtmp_url', (rtmp url))
-```
-
-In the case of an error, call `rpush` or `lpush` on `err_key`, ie:
-
-```lua
-ngx.shared.stream_storage:rpush(err_key,'Failed to get RTMP URL')
-```
+If available, it should also save a shareable HTTP URL to the stream keystore
+as `http_url` - this URL is used for sending out notifications/tweets/etc.
 
 Some example code
 
@@ -334,22 +314,13 @@ Some example code
 function module.publish_start(account,stream)
   local title = stream:get('title')
 
-  return function(dict_prefix, err_key)
-    -- do something with title, like make an http request to the service
-    local rtmp_url = make_rtmp_url_somehow()
-    ngx.shared.stream_storage:set(dict_prefix .. 'rtmp_url', rtmp_url)
-  end
+  -- do something with title, like make an http request to the service
+  local rtmp_url = make_rtmp_url_somehow()
+  return rtmp_url, nil
 end
 ```
 
-## `ok, err = module.publish_started(account, stream, dict_prefix)` (all network modules)
-
-This is run after the function from `publish_start` has finished. If a module
-has some actions it needs to take that can't be done inside the nginx thread,
-this is the time to do it - like copying data from shared memory to the
-keystore.
-
-## `ok, err = module.notify_update(account, stream)` (all network modules)
+## `ok, err = module.notify_update(account, stream, dict_prefix)` (all network modules)
 
 This function is called every 30 seconds while a stream is active.
 
@@ -358,48 +329,29 @@ this is where you'd do it. For example, the YouTube module has to
 'transition' a live broadcast to 'live' after video has started, so it's
 done within this module.
 
-The module should return a function with the following signature:
-
-`function(dict_prefix,err_key)`
-
-The module should pull in any needed keys from the keystores *before*
-returning the function. I seemed to have problems with using
-keystores inside the returned function.
-
-If streaming needs to be stopped for some reason, push a value onto
-`err_key`.
+If streaming needs to be stopped for some reason, return something
+false-y.
 
 ```lua
-function module.notify_update(account, stream)
+function module.notify_update(account, stream, dict_prefix)
   local stream_id = stream:get('stream_id')
 
-  return function(dict_prefix, err_key)
-    -- do some things
-    return true, nil
-  end
+  -- do some things
+  return true, nil
 end
 ```
 
-## `nil = module.publish_stop(account, stream)` (all network modules)
+## `nil = module.publish_stop(account, stream, dict_prefix)` (all network modules)
 
 This function is called when the user stops streaming data. `account`
 and `stream` are keystores to account-wide settings and per-stream 
 settings.
 
-The module should return a function with the following signature:
-
-`function(dict_prefix)`
-
-The module should pull in any needed keys from the keystores *before*
-returning the function. I seemed to have problems with using
-keystores inside the returned function.
 
 ```lua
-function module.publish_stop(account,stream)
-  return function(dict_prefix)
-    -- do whatever you need to do
-    return
-  end
+function module.publish_stop(account,stream, dict_prefix)
+  stream:unset('something')
+  return
 end
 ```
 
