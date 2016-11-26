@@ -20,7 +20,7 @@ To create a new Google app, login to [https://console.developers.google.com](htt
 and create a new project (there's a menu towards the top-left of the screen where you can create a new project).
 
 Once the project's been created, go to the APIs Library and select the
-YouTube Data API, then click "Enable."
+YouTube Data API, then click "Enable." You'll also need the Google+ API.
 
 The, create application credentials by clicking "Credentials," click
 "Create Credentials," then "OAuth API," then move on to "Configure Consent
