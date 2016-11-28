@@ -295,7 +295,7 @@ end
 
 This function is called when the user starts streaming data. `account`
 and `stream` are keystores to account-wide settings and per-stream 
-settings, and `dict_prefix` is a prefix to use if saving items to
+settings, and `dict_prefix` is a prefix to use for saving items to
 the in-memory dictionary.
 
 The returned function should take whatever actions it needs to create a
