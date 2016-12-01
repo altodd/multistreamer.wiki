@@ -291,19 +291,14 @@ end
 ```
 
 
-## `rtmp_url, err = module.publish_start(account, stream, dict_prefix)` (all network modules)
+## `rtmp_url, err = module.publish_start(account, stream)` (all network modules)
 
 This function is called when the user starts streaming data. `account`
 and `stream` are keystores to account-wide settings and per-stream 
-settings, and `dict_prefix` is a prefix to use for saving items to
-the in-memory dictionary.
+settings.
 
 The returned function should take whatever actions it needs to create a
 video, update channel metadata, and get or generate an RTMP URL.
-
-Any ephemeral needed data (video ID) can be saved into shared memory. If
-data needs to be accessed by some code outside of multistreamer, it should
-be saved to the stream keystore.
 
 If available, it should also save a shareable HTTP URL to the stream keystore
 as `http_url` - this URL is used for sending out notifications/tweets/etc.
@@ -320,7 +315,7 @@ function module.publish_start(account,stream)
 end
 ```
 
-## `ok, err = module.notify_update(account, stream, dict_prefix)` (all network modules)
+## `ok, err = module.notify_update(account, stream)` (all network modules)
 
 This function is called every 30 seconds while a stream is active.
 
@@ -333,7 +328,7 @@ If streaming needs to be stopped for some reason, return something
 false-y.
 
 ```lua
-function module.notify_update(account, stream, dict_prefix)
+function module.notify_update(account, stream)
   local stream_id = stream:get('stream_id')
 
   -- do some things
@@ -341,7 +336,7 @@ function module.notify_update(account, stream, dict_prefix)
 end
 ```
 
-## `nil = module.publish_stop(account, stream, dict_prefix)` (all network modules)
+## `nil = module.publish_stop(account, stream)` (all network modules)
 
 This function is called when the user stops streaming data. `account`
 and `stream` are keystores to account-wide settings and per-stream 
@@ -349,9 +344,62 @@ settings.
 
 
 ```lua
-function module.publish_stop(account,stream, dict_prefix)
+function module.publish_stop(account,stream)
   stream:unset('something')
   return
+end
+```
+
+### `read_func, write_func = module.create_comment_funcs(account, stream, send)`
+
+When a stream goes live, this function is called to create read and write
+functions stream comments.
+
+`account` and `stream` are per-account and per-stream keystores, `send` is
+a function that should be called for every new comment/chat/etc on the
+stream.
+
+The returned `read_func` will be spawned into an nginx thread - it should
+loop indefinitely. Whenever it has a new comment, it should call `send` with
+a table like:
+
+```
+type = 'text', -- can be 'text' or 'emote'
+text = 'message', -- only used with type='text'
+from = 'user-from', -- a string with a username, person's name, etc
+```
+
+The `write_func` will be called as-needed to post comments/chat messages
+to the video stream. It should accept one parameter, the message to send.
+
+Example:
+
+```lua
+function module.create_comment_funcs(account,stream,send)
+
+  local http_client = create_http_client(account:get('access_token'))
+  local stream_id = stream:get('stream_id')
+
+  local read_func = function()
+    while true do
+      local res, err = http_client:get_comments(stream_id)
+      if res then
+        for k,v in pairs(res) do
+          send({
+            type = 'text',
+            text = v.message,
+            from = v.from,
+          })
+        end
+      end
+    end
+  end
+
+  local write_func = function(msg)
+    http_client:post_comment(stream_id,msg)
+  end
+
+  return read_func, write_func
 end
 ```
 
