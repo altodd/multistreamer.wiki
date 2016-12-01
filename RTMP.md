@@ -1,9 +1,10 @@
 
 ## Features
 
-| Video Streaming | Metadata Update |
-|-----------------|-----------------|
-| **Yes**         | No              |
+| Video Streaming | Metadata Update | Read Comments | Write Comments  |
+|-----------------|-----------------|---------------|-----------------|
+| **Yes**         | No              | No            | No              |
+
 
 ## Details
 
