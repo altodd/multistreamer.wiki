@@ -366,7 +366,7 @@ a table like:
 ```
 type = 'text', -- can be 'text' or 'emote'
 text = 'message', -- only used with type='text'
-from = 'user-from', -- a string with a username, person's name, etc
+from = { name = 'name', id = 'id' }
 ```
 
 The `write_func` will be called as-needed to post comments/chat messages
@@ -388,10 +388,14 @@ function module.create_comment_funcs(account,stream,send)
           send({
             type = 'text',
             text = v.message,
-            from = v.from,
+            from = {
+              name = v.from.name,
+              id = v.from.id,
+            },
           })
         end
       end
+      ngx.sleep(10)
     end
   end
 
