@@ -2,7 +2,7 @@
 
 | Video Streaming | Metadata Update | Read Comments | Write Comments  |
 |-----------------|-----------------|---------------|-----------------|
-| **Yes**         | **Yes**         | **Yes**       | **In Progress** |
+| **Yes**         | **Yes**         | **Yes**       | No              |
 
 ## Details
 
@@ -11,6 +11,11 @@ their profile.
 
 It supports creating and publishing a Live Video using saved metadata when
 the user starts streaming.
+
+It can also read comments made to the video. Right now, the Facebook Graph API
+v2.8 does not support posting comments to live videos. See
+[https://developers.facebook.com/docs/graph-api/reference/v2.8/live-video/comments](https://developers.facebook.com/docs/graph-api/reference/v2.8/live-video/comments)
+for details.
 
 
 ## Configuration
