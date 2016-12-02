@@ -366,6 +366,7 @@ a table like:
 ```
 type = 'text', -- can be 'text' or 'emote'
 text = 'message', -- only used with type='text'
+markdown = 'markdown-message,' -- markdown variant of message
 from = { name = 'name', id = 'id' }
 ```
 
@@ -388,6 +389,7 @@ function module.create_comment_funcs(account,stream,send)
           send({
             type = 'text',
             text = v.message,
+            markdown = v.markdown,
             from = {
               name = v.from.name,
               id = v.from.id,
