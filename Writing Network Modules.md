@@ -366,7 +366,7 @@ a table like:
 ```
 type = 'text', -- can be 'text' or 'emote'
 text = 'message', -- only used with type='text'
-markdown = 'markdown-message,' -- markdown variant of message
+markdown = 'markdown-message,' -- markdown variant of message (optional)
 from = { name = 'name', id = 'id' }
 ```
 
