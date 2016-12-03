@@ -2,7 +2,7 @@
 
 | Video Streaming | Metadata Update | Read Comments         | Write Comments  |
 |-----------------|-----------------|-----------------------|-----------------|
-| **Yes**         | **Yes**         | **Yes**               | **In Progress** |
+| **Yes**         | **Yes**         | **Yes**               | **Yes**         |
 
 
 ## Details

@@ -7,7 +7,7 @@ Welcome to Wiki!
 | [[Facebook]] | **Yes**         | **Yes**         | **Yes**               | No              |
 | [[RTMP]]     | **Yes**         | No              | No                    | No              |
 | [[Twitch]]   | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
-| [[YouTube]]  | **Yes**         | **Yes**         | **Yes**               | **In Progress** |
+| [[YouTube]]  | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
 
 [[Writing Network Modules]]
 
