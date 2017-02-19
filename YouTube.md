@@ -39,8 +39,8 @@ or
 if you're running Multistreamer under some prefix.
 
 Once you've gotten your Client ID and Secret, add them to the `youtube` key of the
-`networks` table. You'll also need a `country` key, with the 2-character ISO
-country code of your country - this is used for pulling down YouTube categories.
+`networks` table. You'll also need to set the `country` parameter to your country's
+2-character country code. This is used to pull down YouTube categories.
 
 For example:
 
