@@ -355,9 +355,9 @@ end
 When a stream goes live, this function is called to create read and write
 functions stream comments.
 
-`account` and `stream` are per-account and per-stream keystores, `send` is
-a function that should be called for every new comment/chat/etc on the
-stream.
+`account` and `stream` are per-account and per-stream tables (they're keystores
+in table form), `send` is a function that should be called for every new
+comment/chat/etc on the stream.
 
 The returned `read_func` will be spawned into an nginx thread - it should
 loop indefinitely. Whenever it has a new comment, it should call `send` with
@@ -371,15 +371,18 @@ from = { name = 'name', id = 'id' }
 ```
 
 The `write_func` will be called as-needed to post comments/chat messages
-to the video stream. It should accept one parameter, the message to send.
+to the video stream. It should accept a single parameter - a table
+with the keys `type` and `text` - `type` can be `text` (for posting a
+standard comment/message) or `emote` for performing some kind of emote
+action.
 
 Example:
 
 ```lua
 function module.create_comment_funcs(account,stream,send)
 
-  local http_client = create_http_client(account:get('access_token'))
-  local stream_id = stream:get('stream_id')
+  local http_client = create_http_client(account['access_token'])
+  local stream_id = stream['stream_id']
 
   local read_func = function()
     while true do
@@ -402,10 +405,53 @@ function module.create_comment_funcs(account,stream,send)
   end
 
   local write_func = function(msg)
-    http_client:post_comment(stream_id,msg)
+    if msg.type == 'text' then
+      http_client:post_comment(stream_id,msg.text)
+    elseif mgs.type == 'emote' them
+      http_client:post_emote(stream_id,msg.text)
+    end
   end
 
   return read_func, write_func
+end
+```
+
+### `view_func = module.create_viewcount_func(account, stream, send)`
+
+When a stream goes live, this function is called to create a function
+for getting the stream's viewer count.
+
+`account` and `stream` are per-account and per-stream tables (they're keystores
+in table form), `send` is a function that should be called whenever the
+view count has updated.
+
+The returned `view_func` will be spawned into an nginx thread - it should
+loop indefinitely. Whenever it has an updated viewer count, it should call `send` with
+a table like:
+
+```
+viewer_count = 10 -- the current viewer count
+```
+
+Example:
+
+```lua
+function module.create_viewcount_func(account,stream,send)
+
+  local http_client = create_http_client(account['access_token'])
+  local stream_id = stream['stream_id']
+
+  local viewcount_func = function()
+    while true do
+      local res, err = http_client:get_viewcount(stream_id)
+      if res then
+        send({ viewer_count = res.viewcount })
+      end
+      ngx.sleep(10)
+    end
+  end
+
+  return viewcount_func
 end
 ```
 

@@ -34,7 +34,8 @@ or
 if you're running Multistreamer under some prefix.
 
 Once you've gotten your Client ID and Key, add them to the `twitch` key of the
-`networks` table, ie:
+`networks` table. You'll also need to set an RTMP ingest endpoint (somewhere
+close to your server) in the `ingest_server` key. For example:
 
 
 ```lua
@@ -43,6 +44,7 @@ networks = {
   twitch = {
     client_id = 'client_id_goes_here',
     client_secret = 'client_secret_goes_here',
+    ingest_server = ''rtmp://live-sea.twitch.tv/app', -- Twitch Seattle
   },
 },
 ...
