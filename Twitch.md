@@ -14,7 +14,16 @@ It supports updating Channel metadata when the user starts streaming - it
 supports the `Title` and `Game` fields.
 
 
-## Configuration
+### Client-Side Configuration
+
+Here's a description of each item on the "Edit Metadata" screen.
+
+| Setting Name | Description                                                  |
+|--------------|--------------------------------------------------------------|
+| Title        | Sets your stream title when you start pushing video |
+| Game         | Sets your game title when you start pushing video |
+
+## Server-Side Configuration
 
 First, you'll need to register an app with Twitch and get the Client ID and
 Client Secret.

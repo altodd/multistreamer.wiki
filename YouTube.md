@@ -10,8 +10,20 @@
 The YouTube network module allows users to add YouTube
 their profile.
 
+### Client-Side Configuration
 
-## Configuration
+Here's a description of each item on the "Edit Metadata" screen.
+
+| Setting Name | Description                                                  |
+|--------------|--------------------------------------------------------------|
+| Title        | Sets your video title when you start pushing video |
+| Description  | Your video's description |
+| Privacy      | The video's privacy setting |
+| Resolution   | Choose your stream's resolution - 720p, 1080p, etc |
+| Framerate    | Choose your stream's framerate - 30fps or 60fps |
+| Category     | The video's category |
+
+## Server-Side Configuration
 
 First, you'll need to register an app with Google.
 
@@ -56,3 +68,13 @@ networks = {
 },
 ...
 ```
+
+
+
+
+
+
+
+
+
+
