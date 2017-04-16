@@ -23,6 +23,7 @@ has the following pages:
 This is the list of accounts the user has added. You can share some
 accounts with other users. There's also links for adding new accounts.
 
+* [Account Sharing Screen](Share-Account-Screen)
 * [Custom RTMP Page](Custom-RTMP-Page)
 
 ![Index Page Screenshot](index_ss.png)
