@@ -12,8 +12,8 @@ Streams are a collection of accounts. Each of the listed streams
 has the following pages:
 
 * [Metadata Page](Metadata-Page)
-* [Chat Page](chat_page)
-* [Chat Widget](chat_widget)
+* [Chat Page](Chat-Page)
+* [Chat Widget](Chat-Widget)
 * [Add/Remove Accounts](add_remove_accounts)
 * [Stream Permissions](stream_permissions)
 * [Delete Stream](delete_stream)
