@@ -18,5 +18,11 @@ has the following pages:
 * [Stream Permissions](Stream-Permissions)
 * [Delete Stream](Delete-Stream)
 
+## Accounts List
+
+This is the list of accounts the user has added. You can share some
+accounts with other users. There's also links for adding new accounts.
+
+* [Custom RTMP Page](Custom-RTMP-Page)
 
 ![Index Page Screenshot](index_ss.png)
