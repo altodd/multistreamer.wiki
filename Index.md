@@ -11,10 +11,12 @@ The index page has three main sections:
 Streams are a collection of accounts. Each of the listed streams
 has the following pages:
 
-* [Metadata Page](metadata_page.md)
-* [[Chat]]
-* [[Chat Widget]]
-* [[Add/Remove Accounts]]
+* [Metadata Page](metadata_page)
+* [Chat Page](chat_page)
+* [Chat Widget](chat_widget)
+* [Add/Remove Accounts](add_remove_accounts)
+* [Stream Permissions](stream_permissions)
+* [Delete Stream](delete_stream)
 
 
 ![Index Page Screenshot](index_ss.png)
