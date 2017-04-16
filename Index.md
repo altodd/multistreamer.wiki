@@ -14,7 +14,7 @@ has the following pages:
 * [Metadata Page](Metadata-Page)
 * [Chat Page](Chat-Page)
 * [Chat Widget](Chat-Widget)
-* [Add/Remove Accounts](add_remove_accounts)
+* [[Add/Remove Accounts]]
 * [Stream Permissions](stream_permissions)
 * [Delete Stream](delete_stream)
 
