@@ -1,4 +1,8 @@
-Welcome to Wiki!
+Welcome to the wiki!
+
+# Web Interface Usage
+
+[[Index]]
 
 # Modules
 
