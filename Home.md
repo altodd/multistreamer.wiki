@@ -4,6 +4,11 @@ Welcome to the wiki!
 
 [[Index]]
 
+# API Usage
+
+[JSON API v2](JSON)
+[Websocket API](WebSocket)
+
 # Modules
 
 |Network       | Video Streaming | Metadata Update | Read Comments         | Write Comments  |
