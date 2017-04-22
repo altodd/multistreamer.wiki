@@ -3,9 +3,9 @@
 All listed endpoints should be prefixed with `(multistreamer-prefix)/api/v1`, examples:
 
 * `example.com/api/v1/profile`
-* `example.com/multistreamer/api/v1/profile` (if running multistreamer under some prefix
+* `example.com/multistreamer/api/v1/profile` (if running multistreamer under some prefix)
 
-All endpoints except `/auth` required an authentication token, it should be
+All endpoints except `/auth` require an authentication token, it should be
 passed by setting the `Authentication: Bearer <token>` header.
 
 The `/auth` endpoint uses `Authentication: Basic <base64-encoded username:password>`
