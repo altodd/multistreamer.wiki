@@ -189,8 +189,8 @@ Returns a single account
 ## POST /account/:id
 
 Updates an account. The only allowed keys are `settings` (which
-corresponds to the `settings` key from an account object) and
-`ffmpeg_args`. Returns the updated account
+corresponds to the `settings` key from an account object),
+`ffmpeg_args`, and `shares`. Returns the updated account
 
 ### Example Request
 
@@ -205,7 +205,12 @@ corresponds to the `settings` key from an account object) and
 
 ```json
 {
-   "ffmpeg_args" : null
+   "ffmpeg_args" : null,
+   "shares": [
+     { "user": {
+         "id": 2
+     } }
+   ]
 }
 ```
 
