@@ -117,7 +117,6 @@ Returns a list of accounts the user can access
          "name" : "jprjrdev",
          "network" : "twitch",
          "id" : 14,
-         "network_user_id" : "a444f0bb492a110e69b68a614f5112fa2e1f2bd8",
          "settings" : {},
          "shares" : [
             {
@@ -141,7 +140,6 @@ Returns a list of accounts the user can access
             "name" : "A shared rtmp account"
          },
          "id" : 15,
-         "network_user_id" : "553b2da691dce6a5818a20ebfc3e7cc5d981bfb5",
          "updated_at" : "2017-04-22 05:42:51",
          "user_id" : 2
       }
@@ -176,7 +174,6 @@ Returns a single account
             }
          }
       ],
-      "network_user_id" : "a444f0bb492a110e69b68a614f5112fa2e1f2bd8",
       "id" : 14,
       "network" : "twitch",
       "name" : "jprjrdev",
@@ -230,7 +227,6 @@ corresponds to the `settings` key from an account object),
             }
          }
       ],
-      "network_user_id" : "a444f0bb492a110e69b68a614f5112fa2e1f2bd8",
       "id" : 14,
       "network" : "twitch",
       "name" : "jprjrdev",
