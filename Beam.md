@@ -41,7 +41,7 @@ Be sure to check the "Use secret key" box.
 
 Once you've gotten your Client ID and Key, add them to the `beam` key of the
 `networks` table. You'll also want to add an ingest endpoint url with the
-`ingest_server` key
+`ingest_server` key - choose a server located near your server.
 
 
 ```lua
