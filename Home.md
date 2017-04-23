@@ -13,6 +13,7 @@ Welcome to the wiki!
 
 |Network       | Video Streaming | Metadata Update | Read Comments         | Write Comments  |
 |--------------|-----------------|-----------------|-----------------------|-----------------|
+| [[Beam]]     | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
 | [[Facebook]] | **Yes**         | **Yes**         | **Yes**               | No              |
 | [[RTMP]]     | **Yes**         | No              | No                    | No              |
 | [[Twitch]]   | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
