@@ -8,6 +8,7 @@ Welcome to the wiki!
 
 [JSON API v1](JSON)  
 [Websocket API](WebSocket)
+[Webhooks](Webhook)
 
 # Modules
 
