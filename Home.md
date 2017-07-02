@@ -7,7 +7,7 @@ Welcome to the wiki!
 # API Usage
 
 [JSON API v1](JSON)  
-[Websocket API](WebSocket)
+[Websocket API](WebSocket)  
 [Webhooks](Webhook)
 
 # Modules
