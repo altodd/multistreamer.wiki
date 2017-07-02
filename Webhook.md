@@ -8,6 +8,9 @@ The currently supported events:
 * Stream End
 * Comment/Chat Received
 
+These events are configured on a per-webhook basis - so each user can choose
+which events go to which webhook.
+
 All webhooks are made as `POST` requests with the `Content-type: application/json`
 header, and a JSON-encoded body.
 
@@ -16,8 +19,9 @@ There's two kinds of webhooks currently:
 * Discord
 * Raw
 
-The Discord webhook can post messages to a channel. When a user goes live, it will
-post a message with links to any livestreams.
+The Discord webhook can post messages to a channel. When a user goes live, it can
+post a message with links to any livestreams. When a stream receives comments or
+chat messages, they can be posted as well.
 
 The Raw webhook contains more data, and is meant for writing your own tools
 for reacting to events.
