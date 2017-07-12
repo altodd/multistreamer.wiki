@@ -10,6 +10,10 @@
 The YouTube network module allows users to add YouTube
 their profile.
 
+**HEADS-UP** - to livestream on YouTube, your account needs livestreaming
+enabled. Go to https://www.youtube.com/live_dashboard and follow the instructions
+there, otherwise your YouTube account won't work.
+
 ### Client-Side Configuration
 
 Here's a description of each item on the "Edit Metadata" screen.
