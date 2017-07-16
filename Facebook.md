@@ -1,25 +1,6 @@
-## Features
+### Dashboard Settings
 
-| Video Streaming | Metadata Update | Read Comments | Write Comments  |
-|-----------------|-----------------|---------------|-----------------|
-| **Yes**         | **Yes**         | **Yes**       | No              |
-
-## Details
-
-The Facebook network module allows users to add one or more Facebook accounts to
-their profile.
-
-It supports creating and publishing a Live Video using saved metadata when
-the user starts streaming.
-
-It can also read comments made to the video. Right now, the Facebook Graph API
-v2.8 does not support posting comments to live videos. See
-[https://developers.facebook.com/docs/graph-api/reference/v2.8/live-video/comments](https://developers.facebook.com/docs/graph-api/reference/v2.8/live-video/comments)
-for details.
-
-### Client-Side Configuration
-
-Here's a description of each item on the "Edit Metadata" screen.
+Here's a description of each item you see on your stream's dashboard.
 
 | Setting Name | Description                                                  |
 |--------------|--------------------------------------------------------------|
@@ -74,7 +55,7 @@ using sticky mode + continuous on a Facebook Page.
 I highly recommend making a new Stream within Multistreamer when doing a sticky-mode
 video.
 
-## Server-Side Configuration
+## Admin Settings
 
 First, you'll need to register an app with Facebook and get an App ID and
 App Secret.

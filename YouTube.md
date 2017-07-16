@@ -1,22 +1,12 @@
-## Features
+## Before you stream...
 
-| Video Streaming | Metadata Update | Read Comments         | Write Comments  |
-|-----------------|-----------------|-----------------------|-----------------|
-| **Yes**         | **Yes**         | **Yes**               | **Yes**         |
-
-
-## Details
-
-The YouTube network module allows users to add YouTube
-their profile.
-
-**HEADS-UP** - to livestream on YouTube, your account needs livestreaming
+To livestream on YouTube, your account needs livestreaming
 enabled. Go to https://www.youtube.com/live_dashboard and follow the instructions
 there, otherwise your YouTube account won't work.
 
-### Client-Side Configuration
+### Dashboard Settings
 
-Here's a description of each item on the "Edit Metadata" screen.
+Here's a description of each item on your stream's dashboard:
 
 | Setting Name | Description                                                  |
 |--------------|--------------------------------------------------------------|
@@ -27,7 +17,7 @@ Here's a description of each item on the "Edit Metadata" screen.
 | Framerate    | Choose your stream's framerate - 30fps or 60fps |
 | Category     | The video's category |
 
-## Server-Side Configuration
+## Admin Settings
 
 First, you'll need to register an app with Google.
 
