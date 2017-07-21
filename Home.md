@@ -2,7 +2,7 @@ Welcome to the wiki!
 
 # User Guide
 
-Click here: [[User-Guide]]
+Click here: [[User Guide]]
 
 # API Usage
 
