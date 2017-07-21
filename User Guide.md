@@ -25,7 +25,7 @@ The main Multistreamer page is the Index page, which has three main sections:
 
 * Your list of streams
 * Your list of accounts
-* Info on connecting to IRC.
+* Info on connecting to [[IRC]].
 
 Also, it's worth knowing that at anytime, you can click the word "multistreamer"
 in the top-left corner to get back to this index page.
