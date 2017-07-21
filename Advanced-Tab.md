@@ -1,5 +1,3 @@
-# Advanced Tab
-
 If you want to have Multistreamer pull from some video source, you can
 define a puller here.
 

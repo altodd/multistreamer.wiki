@@ -1,5 +1,3 @@
-# Permissions Tab
-
 From this tab, you can grant access to certain aspects
 of your stream to other users on the system.
 

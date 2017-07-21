@@ -1,5 +1,3 @@
-# Stream Dashboard
-
 The stream dashboard is your default view - from here, you have tabs to update
 every part of your stream, including adding and removing accounts, and creating
 webhooks by clicking the appropriate tabs.

@@ -1,5 +1,3 @@
-# Webhooks Tab
-
 From this tab, you can enable webhooks, to send stream
 events to other services. Right now, you can send
 messages to a Discord channel, or send raw data

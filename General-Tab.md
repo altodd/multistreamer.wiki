@@ -1,5 +1,3 @@
-# General Tab
-
 From this tab, you can rename your stream, and enable/disabling
 whether you want the stream to go live immediately when you start
 streaming, or if you want Multistreamer to delay until you click

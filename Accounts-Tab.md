@@ -1,5 +1,3 @@
-# Accounts Tab
-
 This tab is where you can associate accounts with a stream. Just
 check the boxes next to the accounts you'd like to stream to.
 
