@@ -1,22 +1,6 @@
-## Features
+### Dashboard Settings
 
-| Video Streaming | Metadata Update | Read Comments         | Write Comments  |
-|-----------------|-----------------|-----------------------|-----------------|
-| **Yes**         | **Yes**         | **Yes**               | **Yes**         |
-
-
-## Details
-
-The Beam network module allows users to add one or more Beam accounts to
-their profile.
-
-It supports updating channel metadata when the user starts streaming - it
-supports the `Title`, `Game`, and `Audience` fields.
-
-
-### Client-Side Configuration
-
-Here's a description of each item on the "Edit Metadata" screen.
+Here's a description of each item on your stream's dashboard:
 
 | Setting Name | Description                                                  |
 |--------------|--------------------------------------------------------------|
@@ -24,7 +8,7 @@ Here's a description of each item on the "Edit Metadata" screen.
 | Game         | Sets your game title when you start pushing video |
 | Target Audience  | Sets your stream's target audience |
 
-## Server-Side Configuration
+## Admin Settings
 
 First, you'll need to register an app with Beam and get the Client ID and
 Client Secret.
