@@ -1,5 +1,3 @@
-# IRC
-
 Multistreamer isn't just a streaming webapp - it's an IRC server, too!
 
 The IRC interface is used for reading and responding to your stream's
