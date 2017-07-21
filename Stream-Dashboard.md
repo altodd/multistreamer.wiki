@@ -2,6 +2,7 @@ The stream dashboard is your default view - from here, you have tabs to update
 every part of your stream, including adding and removing accounts, and creating
 webhooks by clicking the appropriate tabs.
 
+* Stream Dashboard
 * [[Accounts Tab]]
 * [[Permissions Tab]]
 * [[Webhooks Tab]]
@@ -27,5 +28,6 @@ Each account type has an entry in the wiki with details on every piece of metdat
 * [[Twitch]]
 * [[YouTube]]
 
+## Dashboard Screenshot
 
 ![Dashboard Screenshot](dashboard_ss.png)

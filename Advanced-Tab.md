@@ -10,11 +10,16 @@ Basically, Multistreamer will launch ffmpeg with a command line like:
 ffmpeg (ffmpeg puller args) -f flv rtmp://mutlstireaer-private-url/multistreamer/streamkey
 ```
 
+## Other Tabs
+
 * [[Stream Dashboard]]
 * [[Accounts Tab]]
 * [[Permissions Tab]]
+* [[Webhooks Tab]]
 * [[General Tab]]
-* [[Advanced Tab]]
+* Advanced Tab
+
+## Advanced Tab Screenshot
 
 ![Advanced Tab Screenshot](advanced_tab_ss.png)
 

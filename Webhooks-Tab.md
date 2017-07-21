@@ -22,11 +22,16 @@ If you want to do more advanced things with webhooks, the
 dev-oriented [[Webhook]] wiki page lists what's available
 in the "raw" webhook.
 
+## Other Tabs
+
 * [[Stream Dashboard]]
 * [[Accounts Tab]]
 * [[Permissions Tab]]
+* Webhooks Tab
 * [[General Tab]]
 * [[Advanced Tab]]
+
+## Webhooks Tab Screenshot
 
 ![Webhooks Tab Screenshot](webhooks_tab_ss.png)
 
