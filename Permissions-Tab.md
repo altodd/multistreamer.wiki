@@ -1,9 +1,9 @@
-# Stream Permissions
+# Permissions Tab
 
-You can share streams with other users and control what
-features they're able to access.
+From this tab, you can grant access to certain aspects
+of your stream to other users on the system.
 
-## Chat Permissions
+## Chat Pmerissions
 
 * View Chat - allows the user to view the chat page. They
 can also write comments/messages using any accounts they've
@@ -19,4 +19,11 @@ metadata page.
 * Edit Metadata - allows the user to edit the stream's
 metadata, and provides access to the stream key.
 
-![Stream Permissions Page](stream_permissions_ss.png)
+* [[Stream Dashboard]]
+* [[Accounts Tab]]
+* [[Webhooks Tab]]
+* [[General Tab]]
+* [[Advanced Tab]]
+
+![Permissions Tab Screenshot](permissions_tab_ss.md)
+

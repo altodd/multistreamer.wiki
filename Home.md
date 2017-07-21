@@ -1,8 +1,8 @@
 Welcome to the wiki!
 
-# Web Interface Usage
+# User Guide
 
-[[Index]]
+Click here: [[User-Guide]]
 
 # API Usage
 
