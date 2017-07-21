@@ -1,5 +1,3 @@
-# Delete Stream Page
-
 A basic screen confirming if the user wants to really
 delete their stream.
 

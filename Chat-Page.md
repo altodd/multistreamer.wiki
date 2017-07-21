@@ -1,5 +1,3 @@
-# Chat Page
-
 The chat page lets you view and respond to your multiple streaming
 services chats/comments on one screen.
 

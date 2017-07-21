@@ -1,5 +1,3 @@
-# WebSocket API
-
 The websocket API is used to get live updates and for reading/writing chat messages.
 
 You'll need an access token (see the JSON API docs for information on getting one),

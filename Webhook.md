@@ -1,5 +1,3 @@
-# Webhook
-
 Webhooks are a way to send JSON data to remote servers when events occur.
 
 The currently supported events:

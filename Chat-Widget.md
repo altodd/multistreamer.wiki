@@ -1,5 +1,3 @@
-# Chat Widget
-
 The chat widget is an embedded version of the chat interface. You can
 use it with the OBS BrowserSource plugin.
 

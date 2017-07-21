@@ -1,5 +1,3 @@
-# Custom RTMP Page
-
 The custom RTMP account lets you stream to nearly any streaming
 service. It has the following parameters:
 

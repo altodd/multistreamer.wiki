@@ -1,5 +1,3 @@
-# JSON v1 API
-
 All listed endpoints should be prefixed with `(multistreamer-prefix)/api/v1`, examples:
 
 * `example.com/api/v1/profile`
