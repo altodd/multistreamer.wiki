@@ -23,5 +23,5 @@ metadata, and provides access to the stream key.
 * [[General Tab]]
 * [[Advanced Tab]]
 
-![Permissions Tab Screenshot](permissions_tab_ss.md)
+![Permissions Tab Screenshot](permissions_tab_ss.png)
 
