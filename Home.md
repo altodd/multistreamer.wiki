@@ -6,8 +6,8 @@ Click here: [[User Guide]]
 
 # API Usage
 
-[JSON API v1](JSON API)  
-[Websocket API](WebSocket API)
+[JSON API v1](JSON-API)  
+[Websocket API](WebSocket-API)
 [Webhooks](Webhook)
 
 # Modules
