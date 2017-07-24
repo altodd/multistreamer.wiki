@@ -1,7 +1,7 @@
 This tab is where you can associate accounts with a stream. Just
 check the boxes next to the accounts you'd like to stream to.
 
-If you haven't added any accounts to your profile yet, you
+If you have an account you still need to add to your profile, you
 can do so here - they'll be automatically added to this stream.
 
 ## Other Tabs
