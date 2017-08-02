@@ -14,11 +14,11 @@ Click here: [[User Guide]]
 
 |Network   | User Guide                                   | Admin Guide             | Video Streaming | Metadata Update | Read Comments         | Write Comments  |
 |----------|----------------------------------------------|-------------------------|-----------------|-----------------|-----------------------|-----------------|
-|Mixer     | [User Guide](Mixer---%28User-Settings%29)    | [Admin Guide](Mixer)    | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
-|Facebook  | [User Guide](Facebook---%28User-Settings%29) | [Admin Guide](Facebook) | **Yes**         | **Yes**         | **Yes**               | No              |
-|RTMP      | [User Guide](RTMP---%28User-Settings%29)     | [Admin Guide](RTMP)     | **Yes**         | No              | No                    | No              |
-|Twitch    | [User Guide](Twitch---%28User-Settings%29)   | [Admin Guide](Twitch)   | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
-|YouTube   | [User Guide](YouTube---%28User-Settings%29)  | [Admin Guide](YouTube)  | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
+|Mixer     | [User Guide](Mixer-%28User-Settings%29)    | [Admin Guide](Mixer)    | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
+|Facebook  | [User Guide](Facebook-%28User-Settings%29) | [Admin Guide](Facebook) | **Yes**         | **Yes**         | **Yes**               | No              |
+|RTMP      | [User Guide](RTMP-%28User-Settings%29)     | [Admin Guide](RTMP)     | **Yes**         | No              | No                    | No              |
+|Twitch    | [User Guide](Twitch-%28User-Settings%29)   | [Admin Guide](Twitch)   | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
+|YouTube   | [User Guide](YouTube-%28User-Settings%29)  | [Admin Guide](YouTube)  | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
 
 [[Writing Network Modules]]
 
