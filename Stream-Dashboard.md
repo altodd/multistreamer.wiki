@@ -24,7 +24,7 @@ settings. Fields with a `*` are required.
 
 Each account type has an entry in the wiki with details on every piece of metdata:
 
-* [[Facebook]]
+* [Facebook](Facebook---(User Settings))
 * [[Mixer]]
 * [[Twitch]]
 * [[YouTube]]
