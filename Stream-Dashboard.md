@@ -24,10 +24,10 @@ settings. Fields with a `*` are required.
 
 Each account type has an entry in the wiki with details on every piece of metdata:
 
-* [Facebook (User Settings)](Facebook---%28User-Settings%29)
-* [Mixer](Mixer---%28User-Settings%29)
-* [Twitch](Twitch---%28User-Settings%29)
-* [YouTube](YouTube---%28User-Settings%29)
+* [Facebook (User Settings)](Facebook-%28User-Settings%29)
+* [Mixer](Mixer-%28User-Settings%29)
+* [Twitch](Twitch-%28User-Settings%29)
+* [YouTube](YouTube-%28User-Settings%29)
 
 ### Transcoding
 
