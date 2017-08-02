@@ -1,15 +1,3 @@
-### Dashboard Settings
-
-Here's a description of each item on your stream's dashboard:
-
-| Setting Name | Description                                                  |
-|--------------|--------------------------------------------------------------|
-| Stream Title | Sets your stream title when you start pushing video |
-| Game         | Sets your game title when you start pushing video |
-| Target Audience  | Sets your stream's target audience |
-
-## Admin Settings
-
 First, you'll need to register an app with Mixer and get the Client ID and
 Client Secret.
 
