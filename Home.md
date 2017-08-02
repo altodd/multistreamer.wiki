@@ -12,13 +12,13 @@ Click here: [[User Guide]]
 
 # Modules
 
-|Network       | Video Streaming | Metadata Update | Read Comments         | Write Comments  |
-|--------------|-----------------|-----------------|-----------------------|-----------------|
-|[Mixer (User Settings](Mixer---%28User-Settings%29) [[Mixer]]     | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
-|[Facebook (User Settings](Facebook---%28User-Settings%29) [[Facebook]] | **Yes**         | **Yes**         | **Yes**               | No              |
-| [[RTMP]]     | **Yes**         | No              | No                    | No              |
-|[Twitch (User Settings](Twitch---%28User-Settings%29) [[Twitch]]   | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
-|[YouTube (User Settings](YouTube---%28User-Settings%29) [[YouTube]]  | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
+|Network   | User Guide                                   | Admin Guide             | Video Streaming | Metadata Update | Read Comments         | Write Comments  |
+|----------|----------------------------------------------|-------------------------|-----------------|-----------------|-----------------------|-----------------|
+|Mixer     | [User Guide](Mixer---%28User-Settings%29)    | [Admin Guide](Mixer)    | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
+|Facebook  | [User Guide](Facebook---%28User-Settings%29) | [Admin Guide](Facebook) | **Yes**         | **Yes**         | **Yes**               | No              |
+|RTMP      | [User Guide](RTMP---%28User-Settings%29)     | [Admin Guide](RTMP)     | **Yes**         | No              | No                    | No              |
+|Twitch    | [User Guide](Twitch---%28User-Settings%29)   | [Admin Guide](Twitch)   | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
+|YouTube   | [User Guide](YouTube---%28User-Settings%29)  | [Admin Guide](YouTube)  | **Yes**         | **Yes**         | **Yes**               | **Yes**         |
 
 [[Writing Network Modules]]
 
