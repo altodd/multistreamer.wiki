@@ -9,7 +9,8 @@ Here's a description of each item you see on your stream's dashboard.
 | Profile/Page | What profile/page/group/event to send video to               |
 | Privacy      | The video privacy setting |
 | Continuous   | Whether the video is a "continuous" video (see below for details |
-| Sticky Mode  | Whether to enable "sticky mode" (see below) |
+| Use Existing Event | Instead of having Multistreamer create a live video, you can use an existing, live video |
+| End live video when stream ends | By default, when a video ends Multistreamer signals facebook. Uncheck this to keep the video "live" |
 
 #### Continuous Video
 
@@ -24,34 +25,12 @@ Facebook has two kinds of live videos:
   * Does not save video to Facebook for playback later
   * No maximum time
 
-#### Sticky Mode
+### Existing Events
 
-By default, multistreamer will automatically end the Facebook Live video when you
-disconnect, and creates a new live video everytime you start pushing video.
+Facebook Pages can create a live video and schedule it for a specific date/time, if
+you would rather do that you can. Change the profile/page to a page with a scheduled video
+and save your stream settings. When it refreshes, you'll have a list of existing events
+you can stream to.
 
-In sticky mode, the Facebook Live video is *only* made the first time you push
-video. When you disconnect, the Facebook Live video is left in the "live" state,
-and subsequent video pushes will re-use that video.
-
-Sticky Mode is useful for long video streams, buggy connections, etc - instead of
-starting a new stream and making multiple posts, you can keep re-connecting
-to the same stream.
-
-All the time limits of regular/continuous video still apply, and the stream will
-need to be stopped manually using Facebook. Facebook Pages have an interface for
-manually stopping the stream (go into "Publishing Tools", then "Video Library",
-you'll be able to pull up the video and click "End Live Video"). As far as I know,
-there's no manual interface for ending a Live Video on a personal profile, group,
-or event.
-
-If you push a regular video in "sticky mode" and disconnect, Facebook will end
-the Live Video after being disconnected for a few minutes.
-
-If you instead push a continuous video in "sticky mode," **Facebook will never
-end the Live Video** - the only way to end the video is to either delete the
-video, or (for pages) go into Publishing Tools and end it that way. I only recommend
-using sticky mode + continuous on a Facebook Page.
-
-I highly recommend making a new Stream within Multistreamer when doing a sticky-mode
-video.
-
+When you use this mode, Multistreamer will not change any of the event settings, you'll need
+to manage all video settings manually with Facebook.
