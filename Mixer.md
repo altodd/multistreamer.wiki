@@ -1,3 +1,5 @@
+(Formerly known as Beam)
+
 First, you'll need to register an app with Mixer and get the Client ID and
 Client Secret.
 

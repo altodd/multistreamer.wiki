@@ -52,7 +52,7 @@ accounts with other users. There's also links for adding new accounts.
 ## Account Settings Quick-Reference
 
 * [Facebook](Facebook-%28User-Settings%29)
-* [Mixer](Mixer-%28User-Settings%29)
+* [Mixer](Mixer-%28User-Settings%29) (Note: formerly known as Beam)
 * [Twitch](Twitch-%28User-Settings%29)
 * [YouTube](YouTube-%28User-Settings%29)
 

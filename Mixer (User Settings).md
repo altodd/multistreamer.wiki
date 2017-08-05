@@ -1,3 +1,5 @@
+(Formerly known as Beam)
+
 ### Dashboard Settings
 
 Here's a description of each item on your stream's dashboard:
