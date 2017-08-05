@@ -49,4 +49,11 @@ accounts with other users. There's also links for adding new accounts.
 * [Account Sharing Screen](Share-Account-Screen)
 * [Custom RTMP Page](Custom-RTMP-Page)
 
+## Account Settings Quick-Reference
+
+* [Facebook](Facebook-%28User-Settings%29)
+* [Mixer](Mixer-%28User-Settings%29)
+* [Twitch](Twitch-%28User-Settings%29)
+* [YouTube](YouTube-%28User-Settings%29)
+
 ![Index Page Screenshot](index_ss.png)
