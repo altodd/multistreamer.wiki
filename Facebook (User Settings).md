@@ -9,7 +9,7 @@ Here's a description of each item you see on your stream's dashboard.
 | Profile/Page | What profile/page/group/event to send video to               |
 | Privacy      | The video privacy setting |
 | Continuous   | Whether the video is a "continuous" video (see below for details |
-| Use Existing Event | Instead of having Multistreamer create a live video, you can use an existing, live video |
+| Use Existing Event | Instead of having Multistreamer create a live video, you can use an existing live video |
 | End live video when stream ends | By default, when a video ends Multistreamer signals facebook. Uncheck this to keep the video "live" |
 
 #### Continuous Video
