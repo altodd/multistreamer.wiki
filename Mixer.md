@@ -3,7 +3,7 @@
 First, you'll need to register an app with Mixer and get the Client ID and
 Client Secret.
 
-You can do this from the [Developer Lab](https://mixer.pro/lab) - click "OAuth Clients",
+You can do this from the [Developer Lab](https://mixer.com/lab) - click "OAuth Clients",
 and click the plus icon to register a new application.
 
 In the "Hosts" field, you'll need to type in the hostname to your
