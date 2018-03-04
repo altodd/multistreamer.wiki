@@ -34,3 +34,25 @@ networks = {
 ...
 ```
 
+## A few notes:
+
+Your Facebook app's posts won't be visible to the public until you make
+the app Live.
+
+If you want your app to be usable by other people, you have a few options:
+
+### Option 1
+
+Write and publish an app privacy policy somewhere and generate an app icon.
+Once you do this, you will be able to submit your app to Facebook for App
+Review, and once approved, anybody will be able to use your instance of
+Multistreamer.
+
+### Option 2
+
+If you have only a few people who will be using your instance of Multistreamer,
+you can assign them the "Tester" role within your app. This does require
+the user to have a verified Facebook account (if I recall correctly, this
+means Facebook needs their phone number). After adding the user
+as a Tester, they'll need to login to https://developers.facebook.com/ and
+accept your invite to be a tester of your app.
