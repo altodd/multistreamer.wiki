@@ -37,7 +37,9 @@ networks = {
 ## A few notes:
 
 Your Facebook app's posts won't be visible to the public until you make
-the app Live.
+the app Live. Once Live, any posts made by you (the admin of the app) will
+be visible to others. This applies to your own profile, pages you're ad
+administrator of, and so on.
 
 If you want your app to be usable by other people, you have a few options:
 
