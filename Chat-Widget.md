@@ -19,5 +19,6 @@ Here's each query parameter and what they do:
 * `font_size=x` - sets the font size to `x` pixels
 * `fadeout=x` - fade out messages after `x` seconds
 * `compact` - enable the "compact" layout, which works well for narrower windows
+* `night_mode=(true|false)` - force night mode to be on or off
 
 
