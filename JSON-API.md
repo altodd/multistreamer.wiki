@@ -572,9 +572,9 @@ chat integrations with your own methods.
 The JSON posted, at a minimum, requires:
 
 * `network` - the name of the chat network
-* `from.name`
+* `from.name` - the name to display on the message
 * `type` (can be "text" or "emote")
-* `text` (the text of the message)
+* `text` (the text of the message or emote)
 
 Optional values:
 
