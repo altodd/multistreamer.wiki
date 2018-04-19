@@ -22,6 +22,7 @@ The `/auth` endpoint uses `Authentication: Basic <base64-encoded username:passwo
 | [GET /stream/:id](#get-streamid) | Get single stream |
 | [POST /stream/:id](#post-streamid) | Update stream metadata, accounts, etc |
 | [PATCH /stream/:id](#patch-streamid) | Start/stop stream pushers/pullers |
+| [POST /stream/:id/msg](#post-streamidmsg) | Inject messages into a stream's chat |
 
 ## GET /auth
 
@@ -560,6 +561,59 @@ Sending an empty PATCH request will get the current pull/push status
       "data_pushing" : true,
       "data_incoming" : true
    }
+}
+```
+
+## POST /stream/:id/msg
+
+Used to manually inject messages into Multistreamer, so you can build
+chat integrations with your own methods.
+
+The JSON posted, at a minimum, requires:
+
+* `network` - the name of the chat network
+* `from.name`
+* `type` (can be "text" or "emote")
+* `text` (the text of the message)
+
+Optional values:
+
+* `network_icon` - an SVG icon to display
+* `network_icon_css` - css rules to apply to the network icon
+* `from.picture` - a URL to a profile picture
+* `markdown` - a markdown version of your message
+
+
+### Example Request
+
+```bash
+ curl -XPOST -H 'Content-Type: application/json' \
+   -H 'Authorization: Bearer 005DA1A3540565CEACCC' \
+   -d 'some-json (see request body below)' \
+   http://example.com/api/v1/stream/21/msg
+```
+
+### Example Request Body
+
+```json
+{
+  "network": "discord",
+  "network_icon": "<svg>...</svg>",
+  "network_icon_css": "background-color:#000;",
+  "from": {
+    "name": "Some guy",
+    "picture": "https://example.com/profile.png"
+  },
+  "type": "text",
+  "text": "Hey this is a custom message from a custom network"
+}
+```
+
+### Example Response
+
+```json
+{
+   "status" : "ok"
 }
 ```
 
